@@ -32,7 +32,7 @@
 - As a logged in user, I want to update a route of mine so that I can correct any mistakes/adjustments I would like to make.
 
 #### Acceptance Criteria: I should be able to...
-- Click a button on the post's page to take me to a form that has the existing caption there for me to edit
+- Click a button on the route to update the input fields as long as I own that route
 - Change a routes start/end points, pictures, title and description
 - Receive error messages if I type too many characters, don't set a start/end point, missing title
  - images and description will be optional input fields
@@ -44,7 +44,7 @@
 - As a logged in user, I want to be able to delete a route of mine.
 
 #### Acceptance Criteria: I should be able to...
-- Click a button on the route page that will pop up a confirmation message before completely deleting the post
+- Click a button on the route page that will pop up a confirmation message before completely deleting the route
 - Cancel or confirm deletion
 - See my route disappear off the page so that I know it's been deleted
 - Never see the route on the site again
@@ -71,84 +71,89 @@
 - As a logged in user, I want to be able to see every user's workouts.
 
 #### Acceptance Criteria: I should be able to...
-- Go to my home page/feed and see the routes from the people that I follow in chronological order
-- Go to someone's profile page and see all of their routes in chronological order
-- Go to my profile page and see all of my routes in chronological order
-- Ability to view each individual Route start to finish points, images (if supplied), title and description
-- Click on a route to see comments from other users on the route
+- Go to my home page/feed and see the workout from the people that I follow in chronological order
+- Ability to see every users workout to explore other users and their profile page
+- Go to someone's profile page and see all of their workouts in chronological order
+- Go to my profile page and see all of my workouts in chronological order
+- Ability to view each individual workout images (if supplied), title, description
+- Click on a workout to see comments from other users on the workout
 
 ### UPDATE
-- As a logged in user, I want to update a route of mine so that I can correct any mistakes/adjustments I would like to make.
+- As a logged in user, I want to update a workout of mine so that I can correct any mistakes/adjustments I would like to make.
 
 #### Acceptance Criteria: I should be able to...
-- Click a button on the post's page to take me to a form that has the existing caption there for me to edit
-- Change a routes start/end points, pictures, title and description
-- Receive error messages if I type too many characters, don't set a start/end point, missing title
- - images and description will be optional input fields
-- Click a button to cancel the edit if needed and take me back to the routes page
-- Click a button that will update the specified route if completed
-- See my updated route on the route page once the edit goes through
+- Click a button on the workout to allow me to modify the the input fields for the workout as long as I created that workout
+- Change a workouts pictures, title and description
+- Receive error messages if I type too many characters, don't set a required input field
+ - images will be optional input fields
+- Click a button to cancel the edit if needed and take me back to the workouts page
+- Click a button that will update the specified workout if completed
+- See my updated workout on the workouts page once the edit goes through
 
 ### DELETE
-- As a logged in user, I want to be able to delete a route of mine.
+- As a logged in user, I want to be able to delete a workout of mine.
 
 #### Acceptance Criteria: I should be able to...
-- Click a button on the route page that will pop up a confirmation message before completely deleting the post
+- Click a button on the route page that will pop up a confirmation message before completely deleting the workout 
 - Cancel or confirm deletion
-- See my route disappear off the page so that I know it's been deleted
-- Never see the route on the site again
+- See my workout disappear off the page so that I know it's been deleted
+- Never see the workout on the site again
 
-## 2. Comments
+## Friends
 
 ### Create
-- As the user when scrolling through the feed you will be able to comment on individual posts 
-- Additionally you will be able to comment when a single post is selected
+- As a user you can friend anyone using a button on a users profile page
 #### Acceptance Criteria: I should be able to...
-- Select a text area under a post
+- By reaching a users profile page through the explore workout/route page you can visit a user via a link from a workout/route
+- After clicking the 'Add Friend' button they will be added to your friends list
+
+### READ
+- As the user when scrolling through their profile/user feed they will be able to see workouts/routes of any Friends they have
+#### Acceptance Criteria: I should be able to...
+- You can view all friends from your profile/workout/route feed by their posted workout/route or by a friends list created
+
+### UPDATE
+- As a logged in user you can update your friend list by adding the viewed user from the 'Add Friend' button and will dynamically change to 'Unfriend' when they are already a friend by using this button it will update your friend list dynamically.
+
+### DELETE
+- As a logged in user, I want to be able to remove a user from my friend list.
+
+## Comments
+
+### Create
+- As the user when scrolling through the feed you will be able to comment on individual workouts/routes
+- Additionally you will be able to comment when a single workout/route is selected
+#### Acceptance Criteria: I should be able to...
+- Select a text area under a posted workout/route
 - Type desired comment into selected field 
 - Should not be able to create the comment if nothing was changed/type, will not be able to click submit "greyed out"
 - Click a button to the right of the comment section 
-- Choose the picture/video that I want to comment on
+- Choose the workout/route that I want to comment on
 - Receive error messages if I type too many characters for my comment
 - Click a button that uploads my comment when I'm done
-- See my new comment after submitting on the given image
+- See my new comment after submitting on the given workout/route 
 
 ### READ
-- You have to be logged in to see any comments on any posts
+- You have to be logged in to see any comments on any posted workout/routes
 #### Acceptance Criteria: I should be able to...
-- Go to my home page/feed and see the posts with all comments associated with them
-- Go to someone's post and see all comments in chronological order
+- Go to my home page/feed and see the posted workouts/routes with all comments associated with them
+- Go to someone's posted workout/route and see all comments in chronological order
 - See the comment with the username of the user that submitted the comment
 
 ### UPDATE
-- As a logged in user, I want to update a post of mine so that I can correct any mistakes I've made.
+- As a logged in user, I want to update a comment of mine so that I can correct any mistakes I've made.
 #### Acceptance Criteria: I should be able to...
 - Should only see a ability to update a comment that belongs to the logged in user
 - Should not be able to update the comment if nothing was changed/type, will not be able to click submit "greyed out"
 - Receive error messages if I type too many characters
-- Click a button to cancel the edit if needed and take me back to the post page/home feed
+- Click a button to cancel the edit if needed and take me back to the posted workout/route
 - Click a button that posts the update when I'm ready
-- See my updated post on the post page once the edit goes through
+- See my updated comment on the posted workout/route
 
 ### DELETE
-- As a logged in user, I want to be able to delete a post of mine.
-- As well the owner of the post can delete any comment on their post
+- As a logged in user, I want to be able to delete a comment of mine.
+- As well the owner of the posted workout/route can delete any comment on their post
 #### Acceptance Criteria: I should be able to...
 - Click a button on the post associated to the comment to delete the comment 
 - Will only render a delete button if you are the owner of the comment or post
-
-## 4. Followers
-
-### Create
-- Through the explore page, comments, or likes on other's posts, visit a new user's profile and click the follow button.
-- After hitting follow button, button transforms into following icon.
-
-### Read
-- On any profile, click on the followers or following to display all associated users.
-
-### Delete
-- The user can click the following button.
-- Clicking the button will render a modal to confirm your decision (unfollow, cancel).
-- Selecting unfollow will revert the original following button back to the unfollow state.
-- Cancel will close the modal
 
