@@ -39,3 +39,4 @@
  - POST `/workouts/:workoutId/comments` - creates a new comment for a specified workout
  - PUT `/workoutComments/:commentId` - updates a specified comment
  - DELETE `/workoutComments/:commentId` - deletes a specified comment
+
