@@ -8,7 +8,8 @@
 
 
 ## Activity feed (routes/workouts)
-![image](https://user-images.githubusercontent.com/93111660/201012872-1ad202c5-e984-43fa-8c0c-06d7e77a59d9.png)
+![activity feed](https://user-images.githubusercontent.com/93111660/201257056-252952f1-2242-41df-b640-9802360704de.png)
+
 
 
 ## Explore page for route (main feature)
