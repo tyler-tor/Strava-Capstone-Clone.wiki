@@ -23,49 +23,48 @@
 >* workoutComments: { commentId: { userId: int , username: string, body: string, workoutId: int }, commentId: { userId: int,  username: string, body : string, workoutId: int }, commentId: { userId: int, username: string, body: string, workoutId: int } }
 * }
 
--------------------------------------------------------------------------------------------------------------------------------------------------------
-# Clicking on a post in a profile
+# Clicking on a route/workout in a profile
 
 * state: {
->* session: { user: {userId: int, username: string, profilePicture: string}}
->* posts: { postId: { image: url, caption: string, likes: int }}
->* users: {userId: {userId: int, username: string, profilePicture: string}, userId: {userId: int, username: string, profilePicture: string}, userId: {userId: int, username: string, profilePicture: string}}
->* comments: { commentId: { userId: int , username: string, body: string }, commentId: { userId: int,  username: string, body : string }, commentId: { userId: int, username: string, body: string } }
+>* session: { user: {userId: int, username: string, profilePicture: string, firstName: string, lastName: string, createdAt: timestamp}}
+>* routes: { routeId: { image: url, title: string, description: string, startPoint: coordinate, endPoint: coordinate, distance: int, time: timestamp }}
+>* workouts: { workoutId: { image: url, title: string, description: string, type: string, time: timestamp }}
+>* users: {userId: {userId: int, username: string, profilePicture: string, firstName: string, lastName: string, createdAt: timestamp}, userId: {userId: int, username: string, profilePicture: string, firstName: string, lastName: string, createdAt: timestamp}}
+>* routeComments: { commentId: { userId: int , username: string, body: string, routeId: int }, commentId: { userId: int,  username: string, body : string, routeId: int }, commentId: { userId: int, username: string, body: string, routeId: int } }
+>* workoutComments: { commentId: { userId: int , username: string, body: string, workoutId: int }, commentId: { userId: int,  username: string, body : string, workoutId: int }, commentId: { userId: int, username: string, body: string, workoutId: int } }
 * }
 
 # Clicking on a username for profile
 
 * state: {
->* session: { user: {userId: int, username: string, profilePicture: string}}
->* posts: { postId: { image: url, caption: string, likes: int }, postId: { image: url, caption: string, likes: int }, postId: { image: url, caption: string, likes: int } }
->* users: {userId: {userId: int, username: string, profilePicture: string}, userId: {userId: int, username: string, profilePicture: string}, userId: {userId: int, username: string, profilePicture: string}}
->* comments: { commentId: { userId: int , username: string, body: string }, commentId: { userId: int,  username: string, body : string }, commentId: { userId: int, username: string, body: string } }
->* currentProfile: { user: {userId: int, username: string, profilePicture: string}}
+>* session: { user: {userId: int, username: string, profilePicture: string, firstName: string, lastName: string, createdAt: timestamp}}
+>* routes: { routeId: { image: url, title: string, description: string, startPoint: coordinate, endPoint: coordinate, distance: int, time: timestamp }}
+>* workouts: { workoutId: { image: url, title: string, description: string, type: string, time: timestamp }}
+>* users: {userId: {userId: int, username: string, profilePicture: string, firstName: string, lastName: string, createdAt: timestamp}, userId: {userId: int, username: string, profilePicture: string, firstName: string, lastName: string, createdAt: timestamp}}
+>* routeComments: { commentId: { userId: int , username: string, body: string, routeId: int }, commentId: { userId: int,  username: string, body : string, routeId: int }, commentId: { userId: int, username: string, body: string, routeId: int } }
+>* workoutComments: { commentId: { userId: int , username: string, body: string, workoutId: int }, commentId: { userId: int,  username: string, body : string, workoutId: int }, commentId: { userId: int, username: string, body: string, workoutId: int } }
+>* currentProfile: {userId: int, username: string, profilePicture: string, firstName: string, lastName: string, createdAt: timestamp}}
 * }
 
-# Clicking on likes for post to view all likes
+
+# Clicking on a comments for route/workout
 
 * state: {
->* session: { user: {userId: int, username: string, profilePicture: string}}
->* posts: { postId: { image: url, caption: string, likes: int }}
->* users: {userId: {userId: int, username: string, profilePicture: string}, userId: {userId: int, username: string, profilePicture: string}, userId: {userId: int, username: string, profilePicture: string}}
->* comments: {}
-* }
-
-# Clicking on a comments for post
-
-* state: {
->* session: { user: {userId: int, username: string, profilePicture: string}}
->* posts: { postId: { image: url, caption: string, likes: int }}
->* users: {userId: {userId: int, username: string, profilePicture: string}, userId: {userId: int, username: string, profilePicture: string}, userId: {userId: int, username: string, profilePicture: string}}
->* comments: { commentId: { userId: int , username: string, body: string }, commentId: { userId: int,  username: string, body : string }, commentId: { userId: int, username: string, body: string } }
+>* session: { user: {userId: int, username: string, profilePicture: string, firstName: string, lastName: string, createdAt: timestamp}}
+>* routes: { routeId: { image: url, title: string, description: string, startPoint: coordinate, endPoint: coordinate, distance: int, time: timestamp }}
+>* workouts: { workoutId: { image: url, title: string, description: string, type: string, time: timestamp }}
+>* users: {userId: {userId: int, username: string, profilePicture: string, firstName: string, lastName: string, createdAt: timestamp}, userId: {userId: int, username: string, profilePicture: string, firstName: string, lastName: string, createdAt: timestamp}}
+>* routeComments: { commentId: { userId: int , username: string, body: string, routeId: int }, commentId: { userId: int,  username: string, body : string, routeId: int }, commentId: { userId: int, username: string, body: string, routeId: int } }
+>* workoutComments: { commentId: { userId: int , username: string, body: string, workoutId: int }, commentId: { userId: int,  username: string, body : string, workoutId: int }, commentId: { userId: int, username: string, body: string, workoutId: int } }
 * }
 
 # Clicking to view all users followers/following
 
 * state: {
->* session: { user: {userId: int, username: string, profilePicture: string}}
->* posts: {}
->* users: {userId: {userId: int, username: string, profilePicture: string}, userId: {userId: int, username: string, profilePicture: string}, userId: {userId: int, username: string, profilePicture: string}}
->* comments: {}
+>* session: { user: {userId: int, username: string, profilePicture: string, firstName: string, lastName: string, createdAt: timestamp}}
+>* routes: {}
+>* workouts: {}
+>* users: {userId: {userId: int, username: string, profilePicture: string, firstName: string, lastName: string, createdAt: timestamp}, userId: {userId: int, username: string, profilePicture: string, firstName: string, lastName: string, createdAt: timestamp}}
+>* routeComments: { commentId: { userId: int , username: string, body: string, routeId: int }, commentId: { userId: int,  username: string, body : string, routeId: int }, commentId: { userId: int, username: string, body: string, routeId: int } }
+>* workoutComments: { commentId: { userId: int , username: string, body: string, workoutId: int }, commentId: { userId: int,  username: string, body : string, workoutId: int }, commentId: { userId: int, username: string, body: string, workoutId: int } }
 * }
