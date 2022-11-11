@@ -19,6 +19,7 @@
 >* routes: { routeId: { image: url, title: string, description: string, startPoint: coordinateSet, endPoint: coordinateSet, distance: int, time: timestamp, userId: int }, routeId: { image: url, title: string, description: string, startPoint: coordinateSet, endPoint: coordinateSet, distance: int, time: timestamp, userId: int }}
 >* workouts: { workoutId: { image: url, title: string, description: string, type: string, distance: int, time: timestamp, userId: int }, workoutId: { image: url, title: string, description: string, type: string, distance: int, time: timestamp, userId: int }
 >* users: {userId: {userId: int, username: string, profilePicture: string}, userId: {userId: int, username: string, profilePicture: string}, userId: {userId: int, username: string, profilePicture: string}}
+>* friends: {userId: {userId: int, username: string, profilePicture: string}, userId: {userId: int, username: string, profilePicture: string}, userId: {userId: int, username: string, profilePicture: string}}
 >* routeComments: { commentId: { userId: int , username: string, body: string, routeId: int }, commentId: { userId: int,  username: string, body : string, routeId: int }, commentId: { userId: int, username: string, body: string, routeId: int } }
 >* workoutComments: { commentId: { userId: int , username: string, body: string, workoutId: int }, commentId: { userId: int,  username: string, body : string, workoutId: int }, commentId: { userId: int, username: string, body: string, workoutId: int } }
 * }
@@ -30,6 +31,7 @@
 >* routes: { routeId: { image: url, title: string, description: string, startPoint: coordinate, endPoint: coordinate, distance: int, time: timestamp }}
 >* workouts: { workoutId: { image: url, title: string, description: string, type: string, time: timestamp }}
 >* users: {userId: {userId: int, username: string, profilePicture: string, firstName: string, lastName: string, createdAt: timestamp}, userId: {userId: int, username: string, profilePicture: string, firstName: string, lastName: string, createdAt: timestamp}}
+>* friends: {userId: {userId: int, username: string, profilePicture: string}, userId: {userId: int, username: string, profilePicture: string}, userId: {userId: int, username: string, profilePicture: string}}
 >* routeComments: { commentId: { userId: int , username: string, body: string, routeId: int }, commentId: { userId: int,  username: string, body : string, routeId: int }, commentId: { userId: int, username: string, body: string, routeId: int } }
 >* workoutComments: { commentId: { userId: int , username: string, body: string, workoutId: int }, commentId: { userId: int,  username: string, body : string, workoutId: int }, commentId: { userId: int, username: string, body: string, workoutId: int } }
 * }
@@ -41,6 +43,7 @@
 >* routes: { routeId: { image: url, title: string, description: string, startPoint: coordinate, endPoint: coordinate, distance: int, time: timestamp }}
 >* workouts: { workoutId: { image: url, title: string, description: string, type: string, time: timestamp }}
 >* users: {userId: {userId: int, username: string, profilePicture: string, firstName: string, lastName: string, createdAt: timestamp}, userId: {userId: int, username: string, profilePicture: string, firstName: string, lastName: string, createdAt: timestamp}}
+>* friends: {userId: {userId: int, username: string, profilePicture: string}, userId: {userId: int, username: string, profilePicture: string}, userId: {userId: int, username: string, profilePicture: string}}
 >* routeComments: { commentId: { userId: int , username: string, body: string, routeId: int }, commentId: { userId: int,  username: string, body : string, routeId: int }, commentId: { userId: int, username: string, body: string, routeId: int } }
 >* workoutComments: { commentId: { userId: int , username: string, body: string, workoutId: int }, commentId: { userId: int,  username: string, body : string, workoutId: int }, commentId: { userId: int, username: string, body: string, workoutId: int } }
 >* currentProfile: {userId: int, username: string, profilePicture: string, firstName: string, lastName: string, createdAt: timestamp}}
@@ -54,6 +57,7 @@
 >* routes: { routeId: { image: url, title: string, description: string, startPoint: coordinate, endPoint: coordinate, distance: int, time: timestamp }}
 >* workouts: { workoutId: { image: url, title: string, description: string, type: string, time: timestamp }}
 >* users: {userId: {userId: int, username: string, profilePicture: string, firstName: string, lastName: string, createdAt: timestamp}, userId: {userId: int, username: string, profilePicture: string, firstName: string, lastName: string, createdAt: timestamp}}
+>* friends: {userId: {userId: int, username: string, profilePicture: string}, userId: {userId: int, username: string, profilePicture: string}, userId: {userId: int, username: string, profilePicture: string}}
 >* routeComments: { commentId: { userId: int , username: string, body: string, routeId: int }, commentId: { userId: int,  username: string, body : string, routeId: int }, commentId: { userId: int, username: string, body: string, routeId: int } }
 >* workoutComments: { commentId: { userId: int , username: string, body: string, workoutId: int }, commentId: { userId: int,  username: string, body : string, workoutId: int }, commentId: { userId: int, username: string, body: string, workoutId: int } }
 * }
@@ -65,6 +69,7 @@
 >* routes: {}
 >* workouts: {}
 >* users: {userId: {userId: int, username: string, profilePicture: string, firstName: string, lastName: string, createdAt: timestamp}, userId: {userId: int, username: string, profilePicture: string, firstName: string, lastName: string, createdAt: timestamp}}
+>* friends: {userId: {userId: int, username: string, profilePicture: string}, userId: {userId: int, username: string, profilePicture: string}, userId: {userId: int, username: string, profilePicture: string}}
 >* routeComments: { commentId: { userId: int , username: string, body: string, routeId: int }, commentId: { userId: int,  username: string, body : string, routeId: int }, commentId: { userId: int, username: string, body: string, routeId: int } }
 >* workoutComments: { commentId: { userId: int , username: string, body: string, workoutId: int }, commentId: { userId: int,  username: string, body : string, workoutId: int }, commentId: { userId: int, username: string, body: string, workoutId: int } }
 * }
