@@ -3,7 +3,8 @@
 
 
 ## Homepage - Splash page
-![image](https://user-images.githubusercontent.com/93111660/201012772-e38d88cc-a84a-4982-965d-377e65bb7e89.png)
+![homepage](https://user-images.githubusercontent.com/93111660/201256637-5e04b39a-15fd-4168-8503-02ac960f274a.png)
+
 
 
 ## Activity feed (routes/workouts)
@@ -14,4 +15,5 @@
 ![image](https://user-images.githubusercontent.com/93111660/201013004-ad8592ac-01e6-47d2-be6f-1207f23b8623.png)
 
 
---------------------------------------------------------------------------------------------------------------------------------------------
+## Users profile page
+![image](https://user-images.githubusercontent.com/93111660/201256103-216d24f5-d34a-4430-bf9b-7cd1aef07523.png)
